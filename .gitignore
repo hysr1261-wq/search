@@ -1,0 +1,6 @@
+node_modules/
+data/config.json
+data/results.json
+debug_output.html
+test_links.js
+.env

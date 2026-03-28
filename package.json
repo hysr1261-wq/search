@@ -1,0 +1,19 @@
+{
+  "name": "threads-keyword-crawler",
+  "version": "1.0.0",
+  "description": "Threads 關鍵字爬蟲 + LINE Notify 通知系統",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "fuse.js": "^7.0.0",
+    "node-cron": "^3.0.3",
+    "puppeteer": "^24.40.0"
+  }
+}
